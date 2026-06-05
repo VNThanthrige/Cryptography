@@ -146,13 +146,3 @@ intitle:"index of" ext:bak OR ext:backup
 ```
 
 ---
-
-##  Defensive Awareness
-
-> [!warning] Protect Your Own Site
-> 
-> - Regularly [[Google Dork]] your own domain to find exposures
-> - Use `robots.txt` to restrict sensitive paths
-> - Implement proper authentication on admin panels
-> - Avoid storing sensitive data in publicly accessible files
-> - Use `.htaccess` or server rules to block directory listing

@@ -26,19 +26,6 @@ While GitHub may not fully render these elements, the content and structure rema
 
 ---
 
-##  Repository Structure
-
-```
-eJPT/
-├── README.md
-├── 1. Reconnaissance/
-├── 2. Host & Network Auditing/
-├── 3. Host & Network Penetration Testing/
-├── 4. Web Application Penetration Testing/
-├── 5. AI Enhanced Pentesting/
-└── 6. Goodbye & What's Next/
-```
-
 Each section contains multiple markdown files covering:
 
 * Concept explanations
